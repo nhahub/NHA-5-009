@@ -1,0 +1,7 @@
+streamlit>=1.36
+streamlit-webrtc>=0.58
+av
+tensorflow-cpu>=2.16,<2.21
+mediapipe>=0.10.14
+opencv-python-headless
+numpy<2.2
