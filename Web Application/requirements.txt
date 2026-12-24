@@ -1,0 +1,7 @@
+streamlit>=1.36
+streamlit-webrtc
+av
+opencv-python-headless
+mediapipe
+tensorflow
+numpy
