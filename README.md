@@ -31,10 +31,10 @@ Python, Streamlit, streamlit-webrtc, PyAV, OpenCV, MediaPipe, TensorFlow / Keras
 ## Getting started
 
 ```bash
-git clone https://github.com/salmakandill/EchoSign.git
+git clone https://github.com/nhahub/NHA-5-009.git
 cd EchoSign
 python -m venv venv
-source venv/bin/activate      # Windows: venv\Scripts\activate
+venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
